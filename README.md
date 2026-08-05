@@ -40,11 +40,3 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fliless-ayoub-a34793218/)
 
 ---
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ayoubfliless&show_icons=true&theme=default)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayoubfliless&layout=compact)
-
-</div>
