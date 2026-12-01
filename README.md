@@ -12,7 +12,7 @@
 - 🎓 Agronomy Engineer (2026), Institut Agronomique et Vétérinaire Hassan II — specialized in **Data Science**.
 - 🛰️ I work at the intersection of **deep learning, computer vision, and remote sensing** — from UAV/satellite imagery to actionable models.
 - ⚙️ Comfortable across the full ML lifecycle: **data → modeling → optimization → deployment** (ONNX, TensorRT, Docker, edge devices).
-- 🌱 Open to roles in **ML / Computer Vision Engineering, Data Science, Geospatial ML, and MLOps / Edge AI**.
+- 🌱**ML / Computer Vision Engineering, Data Science, Geospatial ML, and MLOps / Edge AI**.
 
 ### Tech I use
 
